@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b16">
+  <meta name="description" content="Портфолио фронтенд-разработчика: адаптивные сайты, лендинги и визитки с живыми сценариями на JavaScript.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'">
+  <title>Иван — фронтенд-разработчик · портфолио</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/hub.css">
+  <script src="assets/base.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">
+        <span class="logo__mark">ИВ</span>
+        <span>Иван <span style="color:var(--muted);font-weight:500">/ web</span></span>
+      </a>
+      <nav class="nav" data-nav aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+        <a href="#process">Как работаю</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn btn--ghost btn--small" type="button" data-modal-open="auth">Войти</button>
+        <button class="btn btn--small" type="button" data-modal-open="contact">Обсудить проект</button>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow reveal">Фронтенд · вёрстка · интерактив</span>
+          <h1 class="reveal">Сайты, которые <span class="text-accent">досматривают</span> до конца</h1>
+          <p class="lead reveal">Делаю адаптивные лендинги и сайты-визитки: точная вёрстка, аккуратная анимация, понятные формы и интерфейсы входа. Ниже — пять готовых демо, которые можно открыть и проверить прямо в браузере.</p>
+          <p class="margin-note reveal">Пять оригинальных демо, придуманных с нуля: выставка, карта отдыха, школа дизайна, медиа и мастерская печати.</p>
+          <div class="hero__actions reveal">
+            <a class="btn" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+            <button class="btn btn--ghost" type="button" data-modal-open="contact">Написать мне</button>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><span class="stat__value" data-count="5">5</span><span class="stat__label">демо-проектов</span></div>
+            <div class="stat"><span class="stat__value" data-count="100" data-suffix="%">100%</span><span class="stat__label">адаптивность</span></div>
+            <div class="stat"><span class="stat__value" data-count="0">0</span><span class="stat__label">внешних библиотек</span></div>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="orb" data-parallax aria-hidden="true"></div>
+          <div class="hero__panel">
+            <span class="hero__panel-kicker">Проверьте за 2 минуты</span>
+            <h2 class="hero__panel-title">Не верьте скриншотам — откройте демо</h2>
+            <ol class="hero__checks">
+              <li><span>01</span><div><strong>Выберите проект</strong><p>Пять разных услуг: выставка, отдых, школа, спорт и печать.</p></div></li>
+              <li><span>02</span><div><strong>Сужьте окно до 390 px</strong><p>Так сразу видно, честная ли адаптивность и нет ли скролла.</p></div></li>
+              <li><span>03</span><div><strong>Проверьте форму</strong><p>Валидация работает, данные никуда не отправляются.</p></div></li>
+            </ol>
+            <a class="hero__panel-link" href="#projects">Перейти к демо <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Сделано и проверено</span>
+          <h2>Пять направлений — пять живых демо</h2>
+          <p>Каждый проект собран отдельно: со своей палитрой, структурой и сценариями. Откройте любой и посмотрите, как ведёт себя вёрстка на телефоне.</p>
+        </div>
+        <div class="grid grid--3" id="project-grid">
+          <a class="project-card reveal" href="projects/archiv/index.html" style="--card-accent:#e23b2e">
+            <span class="project-card__num">01</span>
+            <span class="project-card__thumb"><img src="assets/img/butik/hero-sw-coat.webp" alt="Пальто из выставки «Архив формы»" loading="lazy"></span>
+            <span class="project-card__title">Архив формы</span>
+            <span class="project-card__desc">Цифровая выставка костюма: фильтр экспонатов, маршрут по залам и запись.</span>
+            <span class="project-card__tags"><span class="tag">выставка</span><span class="tag">фильтр</span><span class="tag">плакат</span></span>
+            <span class="project-card__link">Открыть демо →</span>
+          </a>
+          <a class="project-card reveal" href="projects/tropa/index.html" style="--card-accent:#6d5cff">
+            <span class="project-card__num">02</span>
+            <span class="project-card__thumb"><img src="assets/img/karkas/hero-a-frame.webp" alt="Небольшой дом для отдыха" loading="lazy"></span>
+            <span class="project-card__title">Тропа</span>
+            <span class="project-card__desc">Карта домов для отдыха: поиск, фильтры, избранное и планирование поездки.</span>
+            <span class="project-card__tags"><span class="tag">bento</span><span class="tag">поиск</span><span class="tag">избранное</span></span>
+            <span class="project-card__link">Открыть демо →</span>
+          </a>
+          <a class="project-card reveal" href="projects/forma/index.html" style="--card-accent:#ffd83d">
+            <span class="project-card__num">03</span>
+            <span class="project-card__thumb"><img src="assets/img/mebel/chair-rohlfs.webp" alt="Деревянный стул на выставке работ" loading="lazy"></span>
+            <span class="project-card__title">Форма</span>
+            <span class="project-card__desc">Школа предметного дизайна: курсы, расписание, FAQ и демо-запись.</span>
+            <span class="project-card__tags"><span class="tag">школа</span><span class="tag">табы</span><span class="tag">брутализм</span></span>
+            <span class="project-card__link">Открыть демо →</span>
+          </a>
+          <a class="project-card reveal" href="projects/tribuna/index.html" style="--card-accent:#c6ff3d">
+            <span class="project-card__num">04</span>
+            <span class="project-card__thumb"><img src="assets/img/federacia/ice-arena.webp" alt="Ледовая арена" loading="lazy"></span>
+            <span class="project-card__title">Трибуна</span>
+            <span class="project-card__desc">Спортивный медиажурнал: выпуски, календарь, фотоистории и дайджест.</span>
+            <span class="project-card__tags"><span class="tag">медиа</span><span class="tag">фильтр</span><span class="tag">тикер</span></span>
+            <span class="project-card__link">Открыть демо →</span>
+          </a>
+          <a class="project-card reveal" href="projects/otlisk/index.html" style="--card-accent:#ff3d7f">
+            <span class="project-card__num">05</span>
+            <span class="project-card__thumb"><img src="assets/img/proizvodstvo/letterpress.webp" alt="Вручную наборная печать" loading="lazy"></span>
+            <span class="project-card__title">Оттиск</span>
+            <span class="project-card__desc">Ризограф и ручная печать: тиражи, процесс, FAQ и заявка в демо-режиме.</span>
+            <span class="project-card__tags"><span class="tag">зин</span><span class="tag">табы</span><span class="tag">процесс</span></span>
+            <span class="project-card__link">Открыть демо →</span>
+          </a>
+          <a class="project-card project-card--cta reveal" href="#contacts" style="--card-accent:var(--accent-2)">
+            <span class="project-card__num">06</span>
+            <span class="project-card__title">Ваш проект</span>
+            <span class="project-card__desc">Расскажите задачу — соберу структуру и предложу сроки и стоимость.</span>
+            <span class="project-card__link">Обсудить →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Инструменты</span>
+          <h2>Что я использую в работе</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card reveal"><span class="skill__icon">&lt;/&gt;</span><h3>Вёрстка</h3><p>Semantic HTML, CSS Grid и Flexbox, адаптив от 320 px, кросс-браузерная проверка.</p></article>
+          <article class="card reveal"><span class="skill__icon">JS</span><h3>Сценарии</h3><p>Валидация форм, вкладки, фильтры, модалки, анимации через IntersectionObserver.</p></article>
+          <article class="card reveal"><span class="skill__icon">✓</span><h3>Качество</h3><p>Безопасные строки через textContent, никакого eval, CSP, отказ от внешних CDN.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="process">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Процесс</span><h2>Как проходит работа</h2></div>
+        <ol class="steps">
+          <li class="step reveal"><span>01</span><h3>Разбор задачи</h3><p>Смотрю цели, аудиторию и материалы. Сразу фиксирую, чего не хватает: тексты, фото, доступы.</p></li>
+          <li class="step reveal"><span>02</span><h3>Структура и прототип</h3><p>Согласовываю разделы и сценарии до того, как писать код. Так правки дешевле.</p></li>
+          <li class="step reveal"><span>03</span><h3>Вёрстка и логика</h3><p>Адаптивная вёрстка, интерактив, проверка форм и состояний на разных экранах.</p></li>
+          <li class="step reveal"><span>04</span><h3>Сдача</h3><p>Отдаю исходники, инструкцию и короткий отчёт по проверке. Дорабатываю по согласованным замечаниям.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="contacts">
+      <div class="container cta reveal">
+        <div>
+          <span class="eyebrow">На связи</span>
+          <h2>Обсудим ваш сайт?</h2>
+          <p>Напишите, какая задача и какие материалы уже есть — отвечу с предложениями по структуре и срокам.</p>
+        </div>
+        <button class="btn" type="button" data-modal-open="contact">Оставить заявку</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>Фото: локальные архивы, <a href="assets/img/CREDITS.md">лицензии</a></span>
+      <span><a href="https://github.com/Apillene" rel="noopener noreferrer" target="_blank">github.com/Apillene</a></span>
+    </div>
+  </footer>
+
+  <div class="modal" id="auth" role="dialog" aria-modal="true" aria-label="Вход" aria-hidden="true">
+    <div class="modal__box">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button>
+      <h3>Демо входа</h3>
+      <p style="font-size:13px">Интерфейс проверки полей. Данные не сохраняются и никуда не отправляются.</p>
+      <div class="tabs" data-tabs>
+        <button type="button" class="is-active" data-tab="login">Вход</button>
+        <button type="button" data-tab="register">Регистрация</button>
+      </div>
+      <form data-demo-form data-success="Демо-проверка пройдена. Данные не отправлены." novalidate>
+        <div data-panel="login">
+          <div class="field"><label for="login-email">Почта</label><input id="login-email" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="name@example.com"><span class="field__error" data-error-for="email"></span></div>
+          <div class="field"><label for="login-pass">Пароль</label><input id="login-pass" name="password" type="password" data-rule="required password" autocomplete="current-password" placeholder="минимум 8 символов"><span class="field__error" data-error-for="password"></span></div>
+        </div>
+        <div data-panel="register" hidden>
+          <div class="field"><label for="reg-name">Имя</label><input id="reg-name" name="name" type="text" data-rule="required name" autocomplete="name" placeholder="Как к вам обращаться"><span class="field__error" data-error-for="name"></span></div>
+          <div class="field"><label for="reg-email">Почта</label><input id="reg-email" name="email2" type="email" data-rule="required email" autocomplete="email" placeholder="name@example.com"><span class="field__error" data-error-for="email2"></span></div>
+          <div class="field"><label for="reg-pass">Пароль</label><input id="reg-pass" name="password2" type="password" data-rule="required password" autocomplete="new-password" placeholder="минимум 8 символов"><span class="field__error" data-error-for="password2"></span></div>
+          <div class="field"><label for="reg-confirm">Повторите пароль</label><input id="reg-confirm" name="confirm" type="password" data-confirm="#reg-pass" placeholder="ещё раз"><span class="field__error" data-error-for="confirm"></span></div>
+        </div>
+        <button class="btn" type="submit" style="width:100%">Продолжить</button>
+        <p class="form-note">Демонстрация валидации и состояний интерфейса.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="contact" role="dialog" aria-modal="true" aria-label="Заявка" aria-hidden="true">
+    <div class="modal__box">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button>
+      <h3>Обсудить проект</h3>
+      <p style="font-size:13px">Форма демонстрационная: проверка полей работает, отправки нет.</p>
+      <form data-demo-form data-success="Заявка проверена. В демо-режиме данные не отправляются." novalidate>
+        <div class="field"><label for="c-name">Имя</label><input id="c-name" name="name" type="text" data-rule="required name" autocomplete="name" placeholder="Ваше имя"><span class="field__error" data-error-for="name"></span></div>
+        <div class="field"><label for="c-email">Почта</label><input id="c-email" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="name@example.com"><span class="field__error" data-error-for="email"></span></div>
+        <div class="field"><label for="c-text">Задача</label><textarea id="c-text" name="message" rows="4" data-rule="required" placeholder="Что нужно сделать?"></textarea><span class="field__error" data-error-for="message"></span></div>
+        <button class="btn" type="submit" style="width:100%">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

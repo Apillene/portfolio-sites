@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="ТРИБУНА — независимый спортивный медиажурнал: репортажи, календарь матчей и фотоистории. Демо-издание.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'">
+  <title>ТРИБУНА — независимый спортивный медиажурнал</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/base.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ticker" aria-label="Главные темы выпуска">
+    <div class="ticker__track">
+      <div class="ticker__group">
+        <span>Выпуск № 27 уже на тротуаре</span>
+        <span>«Ледокол» вытащил матч на последней минуте</span>
+        <span>Четыре старта за десять дней: полный календарь</span>
+        <span>Фотоистория: свет, лёд и пыль</span>
+        <span>Дайджест по вторникам — без шума</span>
+      </div>
+      <div class="ticker__group" aria-hidden="true">
+        <span>Выпуск № 27 уже на тротуаре</span>
+        <span>«Ледокол» вытащил матч на последней минуте</span>
+        <span>Четыре старта за десять дней: полный календарь</span>
+        <span>Фотоистория: свет, лёд и пыль</span>
+        <span>Дайджест по вторникам — без шума</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">
+        <span class="logo__mark" aria-hidden="true">Т</span>
+        <span class="logo__text"><strong>ТРИБУНА</strong><small>независимый спортивный журнал</small></span>
+      </a>
+      <nav class="nav" data-nav aria-label="Разделы журнала">
+        <a href="#feed">Лента</a>
+        <a href="#calendar">Календарь</a>
+        <a href="#photo">Фото</a>
+        <a href="#digest">Дайджест</a>
+        <a href="../../index.html">← Портфолио</a>
+      </nav>
+      <div class="header__actions">
+        <span class="header__issue">№ 27 / 2026</span>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <figure class="hero__media">
+        <img src="../../assets/img/federacia/hero-hall.webp" alt="Спортивный зал с трибунами и разметкой площадки перед началом соревнований" width="960" height="540">
+        <figcaption class="hero__credit">Архив ТРИБУНЫ · зал перед стартом</figcaption>
+      </figure>
+      <div class="hero__content">
+        <div class="container">
+          <div class="hero__issue"><span>Выпуск № 27</span><span>26 ноября 2026</span><span>Хоккей · баскетбол · лёгкая атлетика</span></div>
+          <p class="hero__kicker">Главный материал номера</p>
+          <h1>ПОСЛЕ <span class="text-accent">СИГНАЛА</span></h1>
+          <p class="hero__lead">«Ледокол» проигрывал два шага, но вытащил матч в Орехово на последней минуте. Мы были на трибуне, когда зал встал и не сел до финальной сирены.</p>
+          <div class="hero__actions">
+            <button class="btn" type="button" data-scroll-to="#feed">Читать ленту</button>
+            <a class="btn btn--ghost" href="#calendar">Календарь недели</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="feed">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">01 / Лента</span>
+            <h2>ТО, ЧТО СЛУЧИЛОСЬ</h2>
+          </div>
+          <p>Шесть материалов к выпуску № 27: матчи, репортажи и фото. Выберите раздел — лента сузится без перезагрузки. Любой текст можно отправить в закладки.</p>
+        </div>
+
+        <div class="filter reveal" data-filter-tabs role="group" aria-label="Фильтр материалов">
+          <button type="button" class="is-active" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="match" aria-pressed="false">Матчи</button>
+          <button type="button" data-filter="report" aria-pressed="false">Репортажи</button>
+          <button type="button" data-filter="photo" aria-pressed="false">Фото</button>
+        </div>
+        <p class="filter__count">Показано: <span data-visible-count>6 из 6</span></p>
+
+        <div class="materials" data-material-grid>
+          <article class="story reveal" data-category="match">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/ice-arena.webp" alt="Ледовая арена с площадкой и бортами во время перерыва матча" loading="lazy" width="960" height="720">
+              <figcaption class="story__caption">Перерыв, который никто не хотел заканчивать</figcaption>
+            </figure>
+            <span class="story__meta">Матч · 24.11.2026</span>
+            <h3>«Ледокол» вырвал победу на последней минуте</h3>
+            <p>Два отыгрыша за 41 секунду, спорный гол и трибуна, которая не садилась. Разбираем, как команда вытащила матч, которого уже не должна была выигрывать.</p>
+            <div class="story__foot">
+              <span class="story__author">Марина Гусева</span>
+              <button class="save" type="button" data-save="«Ледокол» вырвал победу на последней минуте" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+
+          <article class="story reveal" data-category="report">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/hall-ludwikow.webp" alt="Спортивный зал с деревянным паркетом и баскетбольной площадкой" loading="lazy" width="960" height="540">
+              <figcaption class="story__caption">Вечер в зале, где знают каждый счёт</figcaption>
+            </figure>
+            <span class="story__meta">Репортаж · 22.11.2026</span>
+            <h3>Зал, где каждый знает счёт наизусть</h3>
+            <p>Здесь не спрашивают, кто ведёт — ответ знает даже человек на третьем ряду. Провели вечер с командой, которая играет при полных трибунах и любой погоде за окном.</p>
+            <div class="story__foot">
+              <span class="story__author">Илья Кравец</span>
+              <button class="save" type="button" data-save="Зал, где каждый знает счёт наизусть" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+
+          <article class="story reveal" data-category="photo">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/track.webp" alt="Беговая дорожка стадиона с разметкой и белыми линиями" loading="lazy" width="960" height="640">
+              <figcaption class="story__caption">Сорок кругов до тишины</figcaption>
+            </figure>
+            <span class="story__meta">Фото · 20.11.2026</span>
+            <h3>Сорок кругов до тишины</h3>
+            <p>Мокрая дорожка, ветер в спину и один фотограф на повороте. Одна полоса, на которой видно всё: старт, усталость и последний рывок.</p>
+            <div class="story__foot">
+              <span class="story__author">Даша Резник</span>
+              <button class="save" type="button" data-save="Сорок кругов до тишины" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+
+          <article class="story reveal" data-category="match">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/hockey-arena.webp" alt="Хоккейная арена с ледовой площадкой до начала игры" loading="lazy" width="960" height="640">
+              <figcaption class="story__caption">«Орёл» против «Прибоя»: разбор без лишних слов</figcaption>
+            </figure>
+            <span class="story__meta">Матч · 18.11.2026</span>
+            <h3>«Орёл» и «Прибой»: разборка без лишних слов</h3>
+            <p>Ни одного лишнего паса, две контратаки и три тайм-аута. Разговор в раздевалке после второго периода решил исход больше, чем любая комбинация.</p>
+            <div class="story__foot">
+              <span class="story__author">Артём Соколов</span>
+              <button class="save" type="button" data-save="«Орёл» и «Прибой»: разборка без лишних слов" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+
+          <article class="story reveal" data-category="report">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/track-outdoor.webp" alt="Стадион с легкоатлетической дорожкой и открытыми трибунами" loading="lazy" width="960" height="640">
+              <figcaption class="story__caption">Стадион, где ветер решает всё</figcaption>
+            </figure>
+            <span class="story__meta">Репортаж · 15.11.2026</span>
+            <h3>Ветер против секундомера</h3>
+            <p>На этом стадионе секундомер — не главный судья. Что делает бегун, когда ремонт дорожки закончился за час до старта, а ветер с моря не собирается стихать.</p>
+            <div class="story__foot">
+              <span class="story__author">Марина Гусева</span>
+              <button class="save" type="button" data-save="Ветер против секундомера" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+
+          <article class="story reveal" data-category="photo">
+            <figure class="story__media">
+              <img src="../../assets/img/federacia/hall-klodde.webp" alt="Светлый спортивный зал с разметкой площадки и рядами сидений" loading="lazy" width="960" height="640">
+              <figcaption class="story__caption">Геометрия зала до прихода команд</figcaption>
+            </figure>
+            <span class="story__meta">Фото · 12.11.2026</span>
+            <h3>Геометрия пустого зала</h3>
+            <p>Линии, углы, свет и ни одного человека. Сняли арену до прихода команд — и получили портрет будущего матча, который ещё только начнётся.</p>
+            <div class="story__foot">
+              <span class="story__author">Даша Резник</span>
+              <button class="save" type="button" data-save="Геометрия пустого зала" aria-pressed="false">Сохранить</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="calendar">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">02 / Календарь</span>
+            <h2>БЛИЖАЙШИЕ СТАРТЫ</h2>
+          </div>
+          <p>Четыре даты, которые стоит обвести в блокноте. Время местное, место съёмки и состав команд — часть вымышленной вселенной ТРИБУНЫ.</p>
+        </div>
+        <ol class="calendar__list reveal">
+          <li class="calendar__row">
+            <span class="calendar__date">28 ноя</span>
+            <div>
+              <span class="calendar__kind">Хоккей · регулярный чемпионат</span>
+              <h3>«Ледокол» — «Красные ворота»</h3>
+              <p>19:00 · Ледовая арена, Орехово</p>
+            </div>
+            <span class="calendar__note">12-й тур</span>
+          </li>
+          <li class="calendar__row">
+            <span class="calendar__date">02 дек</span>
+            <div>
+              <span class="calendar__kind">Баскетбол · кубок зимы</span>
+              <h3>«Прибой» — «Металлург-2»</h3>
+              <p>18:30 · Зал «Волна», Приморск</p>
+            </div>
+            <span class="calendar__note">1/8 финала</span>
+          </li>
+          <li class="calendar__row">
+            <span class="calendar__date">07 дек</span>
+            <div>
+              <span class="calendar__kind">Лёгкая атлетика · контрольный старт</span>
+              <h3>600 метров: открытый зачёт</h3>
+              <p>14:00 · Стадион «Северный», Выборг</p>
+            </div>
+            <span class="calendar__note">стартовая сессия</span>
+          </li>
+          <li class="calendar__row">
+            <span class="calendar__date">13 дек</span>
+            <div>
+              <span class="calendar__kind">Хоккей · товарищеский матч</span>
+              <h3>«Орёл» — «Сокол-Выборг»</h3>
+              <p>17:00 · Ледовая арена, Орехово</p>
+            </div>
+            <span class="calendar__note">контроль перед туром</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tight photo-story" id="photo">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">03 / Фотоистория</span>
+            <h2>СВЕТ, ЛЁД И ПЫЛЬ</h2>
+          </div>
+          <p>Три кадра, которые лучше объясняют спорт, чем любая статистика. Снимали до старта, в перерыве и после того, как трибуны опустели.</p>
+        </div>
+        <div class="photo-story__grid reveal">
+          <figure class="shot shot--lead">
+            <img src="../../assets/img/federacia/ice-arena.webp" alt="Ледовая площадка в перерыве: борты, ворота и свет арены" loading="lazy" width="960" height="720">
+            <figcaption><strong>1. Перерыв.</strong> Лёд ещё помнит предыдущий бросок, а следующий игрок не вышел из раздевалки.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/img/federacia/track-outdoor.webp" alt="Пустая легкоатлетическая дорожка стадиона в дневном свете" loading="lazy" width="960" height="640">
+            <figcaption><strong>2. Ветер.</strong> Дорожка ждёт старт, хотя погода уже написала свои правила.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/img/federacia/hall-klodde.webp" alt="Спортивный зал с ровным светом и пустой игровой площадкой" loading="lazy" width="960" height="640">
+            <figcaption><strong>3. Геометрия.</strong> До первого свистка осталось двадцать минут, но зал уже выглядит как схема.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="digest">
+      <div class="container digest">
+        <div class="reveal">
+          <span class="eyebrow">04 / Дайджест</span>
+          <h2>ПО ВТОРНИКАМ, БЕЗ ШУМА</h2>
+          <p>Три главных материала, календарь на неделю и одна фотоистория. Письмо приходит вторником утром — вовремя, коротко и без напоминалок в пустые дни.</p>
+          <p class="digest__fine">Редакция вымышленная, адрес не сохраняется: это демонстрация формы, а не настоящая рассылка.</p>
+        </div>
+        <form class="digest__form reveal" data-demo-form data-success="Подписка оформлена в демо: адрес не сохранён и никуда не отправлен." novalidate>
+          <div class="field">
+            <label for="digest-name">Имя</label>
+            <input id="digest-name" name="name" type="text" data-rule="required name" autocomplete="name" placeholder="Как к вам обращаться">
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="digest-email">Почта</label>
+            <input id="digest-email" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="name@example.com">
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+          <div class="field field--check">
+            <label for="digest-agree"><input id="digest-agree" name="agree" type="checkbox" checked> Только дайджест, без дополнительных писем</label>
+          </div>
+          <button class="btn" type="submit">Подписаться</button>
+          <p class="form-note">Демо-форма: поля проверяются в браузере, данные никуда не уходят.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© ТРИБУНА, выпуск № 27. Вымышленное издание: команды, даты и материалы придуманы для демо.</span>
+      <span>Фото: Wikimedia Commons · <a href="../../assets/img/CREDITS.md">лицензии и авторы</a></span>
+      <a href="../../index.html">← Портфолио</a>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

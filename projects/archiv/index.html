@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1ea">
+  <meta name="description" content="АРХИВ ФОРМЫ — цифровая выставка истории костюма: шесть экспонатов, маршрут по залам и демо-запись на визит.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'">
+  <title>АРХИВ ФОРМЫ — цифровая выставка костюма</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/base.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="АРХИВ ФОРМЫ — наверх"><span class="logo__mark" aria-hidden="true">АФ</span><span>Архив формы</span></a>
+      <nav class="nav" data-nav aria-label="Навигация по выставке">
+        <a href="#manifest">Манифест</a>
+        <a href="#exhibits">Экспонаты</a>
+        <a href="#route">Маршрут</a>
+        <a href="#visit">Визит</a>
+        <a href="../../index.html">← Портфолио</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn btn--small btn--signal" type="button" data-scroll-to="#visit">Записаться</button>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__intro">
+          <span class="eyebrow">Цифровая выставка · 14.11.2026 — 28.02.2027</span>
+          <h1 id="hero-title" class="reveal" aria-label="ФОРМА / И ПАМЯТЬ"><span class="hero__line">ФОРМА <span class="hero__slash" aria-hidden="true">/</span></span><span class="hero__line text-accent">И ПАМЯТЬ</span></h1>
+          <p class="lead reveal">Шесть вещей, которые пережили своих владельцев. Смотрим на швы, потертости и странные решения портновой мысли — и пытаемся понять, как форма становится памятью.</p>
+          <div class="hero__actions reveal">
+            <button class="btn" type="button" data-scroll-to="#exhibits">Смотреть экспонаты</button>
+            <button class="btn btn--ghost" type="button" data-scroll-to="#route">Маршрут по залам</button>
+          </div>
+          <dl class="hero__meta reveal">
+            <div><dt>Формат</dt><dd>онлайн-зал</dd></div>
+            <div><dt>Экспонатов</dt><dd>06 единиц</dd></div>
+            <div><dt>Вход</dt><dd>свободный</dd></div>
+          </dl>
+        </div>
+        <figure class="hero__plate reveal">
+          <span class="plate__index" aria-hidden="true">00</span>
+          <div class="plate__frame">
+            <img src="../../assets/img/butik/hero-sw-coat.webp" alt="Пальто-свинг «Северный ветер»: широкий воротник и свободный крой" width="615" height="900">
+            <span class="plate__tag">ВХОД В ЭКСПОЗИЦИЮ</span>
+          </div>
+          <figcaption>00 / Пальто-свинг «Северный ветер», 1956. Шерсть, вискозная подкладка. Экспонат открывает выставку.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="manifesto container" id="manifest" aria-labelledby="manifest-title">
+      <div>
+        <span class="eyebrow">01 / Манифест</span>
+        <h2 id="manifest-title">Не вещи.<br>Следы.</h2>
+      </div>
+      <div class="manifesto__body reveal">
+        <p>Мы собрали вещи, у которых остались следы носки: потертый ворот, перешитая подкладка, застежка, которую чинили дважды. Здесь нет витрин в идеальном состоянии. Есть попытка прочитать форму как документ — и понять, почему она вообще дошла до нас.</p>
+        <p class="manifesto__note">Правило зала: не реставрируем до блеска. Починка — часть экспоната, а не пометка на полях.</p>
+      </div>
+    </section>
+
+    <section class="section" id="exhibits" aria-labelledby="exhibits-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">02 / Каталог</span>
+          <h2 id="exhibits-title">Экспонаты</h2>
+          <p>Выберите группу — витрина перестроится без перезагрузки. Каждый экспонат можно добавить в свой маршрут.</p>
+        </div>
+        <div class="filters" data-filters role="group" aria-label="Фильтр экспонатов">
+          <button class="is-active" type="button" data-filter="all">Все · 06</button>
+          <button type="button" data-filter="outer">Верхняя одежда · 03</button>
+          <button type="button" data-filter="suit">Костюм · 01</button>
+          <button type="button" data-filter="knit">Трикотаж · 02</button>
+        </div>
+        <p class="filter-status" data-filter-status role="status" aria-live="polite">Показаны все экспонаты: 6</p>
+
+        <div class="exhibit-grid">
+          <article class="exhibit reveal" data-exhibit data-category="outer">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/coat-boteh.webp" alt="Пальто-кафтан «Пепел и мел» с широким воротником и меховой отделкой" loading="lazy">
+                <span class="exhibit__num">01</span>
+              </div>
+              <figcaption>Зал 01 · Верхняя одежда · 1924</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Пальто-кафтан «Пепел и мел»</h3>
+            <p class="exhibit__meta">Шерсть · меховая отделка · инв. АФ-01</p>
+            <p class="exhibit__text">Широкий ворот держит форму, даже когда пальто висит пусто. На подкладке осталась карандашная метка мастерской.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">01 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Пальто-кафтан «Пепел и мел»">В маршрут</button></div>
+          </article>
+
+          <article class="exhibit reveal" data-exhibit data-category="suit">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/suit-cashin.webp" alt="Костюм «Складка и замок» из плотного твида с металлической застежкой" loading="lazy">
+                <span class="exhibit__num">02</span>
+              </div>
+              <figcaption>Зал 02 · Костюм · 1968</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Костюм «Складка и замок»</h3>
+            <p class="exhibit__meta">Твид · металл · инв. АФ-02</p>
+            <p class="exhibit__text">Замок на нижней юбке когда-то считали слишком смелым решением. Мы оставили его как есть — вместе с маленькой заплаткой.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">02 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Костюм «Складка и замок»">В маршрут</button></div>
+          </article>
+
+          <article class="exhibit reveal" data-exhibit data-category="knit">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/missoni-set.webp" alt="Трикотажный комплект «Полосы на полях» из шерсти разной ширины" loading="lazy">
+                <span class="exhibit__num">03</span>
+              </div>
+              <figcaption>Зал 03 · Трикотаж · 1973</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Комплект «Полосы на полях»</h3>
+            <p class="exhibit__meta">Шерстяное полотно · инв. АФ-03</p>
+            <p class="exhibit__text">Полосы разной ширины: издали сливаются, вблизи спорят друг с другом. Получается рисунок, который читается только шагами.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">03 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Комплект «Полосы на полях»">В маршрут</button></div>
+          </article>
+
+          <article class="exhibit reveal" data-exhibit data-category="outer">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/coat-red.webp" alt="Красное пальто «Красная линия» с четкой линией воротника" loading="lazy">
+                <span class="exhibit__num">04</span>
+              </div>
+              <figcaption>Зал 03 · Верхняя одежда · 1961</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Пальто «Красная линия»</h3>
+            <p class="exhibit__meta">Шерсть · подкладка · инв. АФ-04</p>
+            <p class="exhibit__text">Красный работает как сигнал: сначала замечаешь линию воротника, потом всю форму. Один цвет держит весь экспонат.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">04 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Пальто «Красная линия»">В маршрут</button></div>
+          </article>
+
+          <article class="exhibit reveal" data-exhibit data-category="knit">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/sweater-dress.webp" alt="Платье-трикотаж «Пружина» плотной вязки с узкими рукавами" loading="lazy">
+                <span class="exhibit__num">05</span>
+              </div>
+              <figcaption>Зал 04 · Трикотаж · 1967</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Платье-трикотаж «Пружина»</h3>
+            <p class="exhibit__meta">Плотная вязка · инв. АФ-05</p>
+            <p class="exhibit__text">Держит силуэт без подкладки и каркаса. На манжете сохранилась ручная метка размера — тонкая, почти стертая.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">05 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Платье-трикотаж «Пружина»">В маршрут</button></div>
+          </article>
+
+          <article class="exhibit reveal" data-exhibit data-category="outer">
+            <figure class="exhibit__figure">
+              <div class="exhibit__frame">
+                <img src="../../assets/img/butik/coat-auguste.webp" alt="Длинное пальто «Тень на лестнице» с узким воротником" loading="lazy">
+                <span class="exhibit__num">06</span>
+              </div>
+              <figcaption>Зал 04 · Верхняя одежда · 1949</figcaption>
+            </figure>
+            <h3 data-exhibit-title>Пальто «Тень на лестнице»</h3>
+            <p class="exhibit__meta">Шерсть · вискоза · инв. АФ-06</p>
+            <p class="exhibit__text">Длинный силуэт и узкий воротник. Его легко узнать по тому, как ложится тень на спинку, когда вещь висит на крючке.</p>
+            <div class="exhibit__foot"><span class="exhibit__index">06 / 06</span><button class="btn btn--small" type="button" data-route-add aria-label="Добавить в маршрут: Пальто «Тень на лестнице»">В маршрут</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section route" id="route" aria-labelledby="route-title">
+      <div class="container route__grid">
+        <div class="route__intro">
+          <span class="eyebrow">03 / Маршрут</span>
+          <h2 id="route-title">Четыре зала,<br>шесть вещей</h2>
+          <p>Идём от метки мастера к последней строчке. Можно пройти залы по порядку или собрать свой список кнопками «В маршрут».</p>
+          <p class="route__counter" data-route-counter role="status" aria-live="polite">В маршруте: 0 / 06</p>
+        </div>
+        <ol class="route-list">
+          <li>
+            <span class="route-list__num" aria-hidden="true">01</span>
+            <div><h3>Зал входа. Метка мастера</h3><p>Начинаем с подкладок и карандашных пометок. Именно здесь видно, что вещь делали руки, а не конвейер.</p><p class="route-list__meta">Экспонат 01 · 1924</p></div>
+          </li>
+          <li>
+            <span class="route-list__num" aria-hidden="true">02</span>
+            <div><h3>Зал силуэта. Плечо и посадка</h3><p>Сравниваем твидный костюм и пальто-свинг: как менялась линия плеча и что оставалось неизменным.</p><p class="route-list__meta">Экспонаты 02, 00 · 1968 / 1956</p></div>
+          </li>
+          <li>
+            <span class="route-list__num" aria-hidden="true">03</span>
+            <div><h3>Зал цвета. Один красный</h3><p>Полосы трикотажа спорят друг с другом, а красное пальто молчит до последней пуговицы. Два разных способа работать с цветом.</p><p class="route-list__meta">Экспонаты 03, 04 · 1973 / 1961</p></div>
+          </li>
+          <li>
+            <span class="route-list__num" aria-hidden="true">04</span>
+            <div><h3>Зал возврата. Вещь как документ</h3><p>Финал о починках и метках размера. Что сохранять, а что уже невозможно стереть — этот вопрос остаётся открытым.</p><p class="route-list__meta">Экспонаты 05, 06 · 1967 / 1949</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div class="visit__intro">
+          <span class="eyebrow">04 / Визит</span>
+          <h2 id="visit-title">Прийти<br>и посмотреть</h2>
+          <p>Выставка работает онлайн каждый день. Если хотите пройти её вместе с хранителем, оставьте имя, почту и удобную дату — мы подберём время.</p>
+          <p class="visit__note" id="visit-note">Демонстрационная форма: поля проверяются, данные никуда не отправляются.</p>
+        </div>
+        <form class="visit__form" data-demo-form data-success="Запись проверена. Это демо — данные не отправлены." novalidate aria-describedby="visit-note">
+          <div class="field">
+            <label for="v-name">Имя</label>
+            <input id="v-name" name="name" type="text" data-rule="required name" autocomplete="name" placeholder="Как к вам обращаться">
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="v-mail">Почта</label>
+            <input id="v-mail" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="name@example.com">
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="v-date">Дата визита</label>
+            <input id="v-date" name="date" type="date" data-rule="required" aria-describedby="visit-note">
+            <span class="field__error" data-error-for="date"></span>
+          </div>
+          <button class="btn btn--signal" type="submit">Записаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>АРХИВ ФОРМЫ · вымышленная выставка · <a href="../../assets/img/CREDITS.md">Кредиты фотографий</a></span>
+      <a href="../../index.html">← Портфолио</a>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

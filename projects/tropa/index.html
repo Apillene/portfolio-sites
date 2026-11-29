@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="ТРОПА — демо-карта маленьких домов и тихих мест для отдыха: поиск, фильтры и избранное.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'">
+  <title>ТРОПА — карта тихих мест · демо</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/base.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="tropa-page">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top"><span class="logo__mark">Т</span><span>ТРОПА</span></a>
+      <nav class="nav" data-nav aria-label="Навигация">
+        <a href="#map">Карта мест</a>
+        <a href="#how">Как это работает</a>
+        <a href="#plan">Планирование</a>
+        <a href="../../index.html">← Портфолио</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn btn--small" type="button" data-scroll-to="#plan">Составить маршрут</button>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow">Карта выходных · без брони и звонков</span>
+            <h1>Небольшие дома, где хочется <span class="text-accent">остаться ещё на ночь</span></h1>
+            <p class="lead">ТРОПА собирает тихие уголки: лесные полки, полевые хаты и дворы у старых дорог. Ищите по названию, откладывайте понравившееся, прикидывайте поездку.</p>
+            <div class="hero__actions">
+              <button class="btn" type="button" data-scroll-to="#map">Смотреть карту</button>
+              <button class="btn btn--ghost" type="button" data-scroll-to="#plan">Запланировать выезд</button>
+            </div>
+            <p class="hero__hint">Демо-карта: цены — намётки, бронирование не работает.</p>
+          </div>
+          <div class="hero__art">
+            <figure class="hero__photo">
+              <img src="../../assets/img/karkas/hero-a-frame.webp" alt="Дом с острым фронтоном среди деревьев">
+              <figcaption class="hero__caption">Остановка «Еловая стрелка» · 06:40</figcaption>
+            </figure>
+            <div class="hero__sticker"><span aria-hidden="true">✦</span> 6 мест по пути</div>
+            <div class="hero__chip"><strong>24–28 °C</strong><span>в тени у дома</span></div>
+          </div>
+        </div>
+
+        <div class="finder" aria-label="Поиск и фильтры мест">
+          <div class="finder__top">
+            <div class="search">
+              <label for="spot-search">Найти по названию</label>
+              <input id="spot-search" type="search" placeholder="Например, Полка или Двор" autocomplete="off">
+              <button class="search__clear" type="button" data-search-clear aria-label="Очистить поиск" hidden>×</button>
+            </div>
+            <div class="filters" data-filters role="group" aria-label="Тип места">
+              <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+              <button class="filter" type="button" data-filter="лес" aria-pressed="false">Лес</button>
+              <button class="filter" type="button" data-filter="поле" aria-pressed="false">Поле</button>
+              <button class="filter" type="button" data-filter="город" aria-pressed="false">Город</button>
+            </div>
+          </div>
+          <div class="finder__meta">
+            <span data-visible-count>6 из 6 мест</span>
+            <span>В избранном: <strong id="fav-count">0</strong></span>
+            <span>Подсказка: нажмите ♡ у дома, чтобы не потерять его</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight section--map" id="map">
+      <div class="container">
+        <div class="map-head">
+          <div>
+            <span class="eyebrow">Карта настроений</span>
+            <h2>Шесть точек, шесть разных выходных</h2>
+            <p>У каждого места свой характер: где-то пахнет сосной, где-то — горячим хлебом, а где-то просто удобно выйти из города на один день.</p>
+          </div>
+          <div class="map-legend" aria-label="Условные обозначения">
+            <span><i class="dot dot--violet" aria-hidden="true"></i> лес</span>
+            <span><i class="dot dot--mint" aria-hidden="true"></i> поле</span>
+            <span><i class="dot dot--peach" aria-hidden="true"></i> город</span>
+          </div>
+        </div>
+
+        <div class="bento" data-spots>
+          <article class="spot spot--wide reveal" data-spot data-id="polka" data-name="Мохнатая Полка" data-type="лес">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/cabin-on-stilts.webp" alt="Дом на сваях среди деревьев" loading="lazy">
+              <figcaption class="spot__caption">01 · дом на сваях среди деревьев</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Лес</span><span class="spot__price">≈ 5 400 ₽ / ночь</span></div>
+              <h3>Мохнатая Полка</h3>
+              <p>Терраса на сваях, кофе на рассвете и тропинка к ручью. Берём только выходные, без длительных сборов.</p>
+              <div class="spot__foot">
+                <span class="spot__where">18 км от трассы · тихая дорога</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Мохнатая Полка">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot spot--side reveal" data-spot data-id="eley" data-name="Дом у Трёх Елей" data-type="лес">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/a-frame-wyoming.webp" alt="Узкий дом с высокой треугольной крышей в лесу" loading="lazy">
+              <figcaption class="spot__caption">02 · крыша почти касается елей</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Лес</span><span class="spot__price">≈ 4 900 ₽ / ночь</span></div>
+              <h3>Дом у Трёх Елей</h3>
+              <p>Самый узкий дом в карте: внутри одна комната, печка и окно точно на уровень глаз. Спать здесь хочется дольше, чем планировал.</p>
+              <div class="spot__foot">
+                <span class="spot__where">Три ели у забора · без соседей</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Дом у Трёх Елей">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot spot--third reveal" data-spot data-id="perekus" data-name="Полевой Перекус" data-type="поле">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/old-watermill.webp" alt="Старая водяная мельница у реки" loading="lazy">
+              <figcaption class="spot__caption">03 · у старой мельницы</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Поле</span><span class="spot__price">≈ 2 800 ₽ / день</span></div>
+              <h3>Полевой Перекус</h3>
+              <p>Пекарня в амбаре, скамейка под яблоней и дорога, по которой приятно идти никуда.</p>
+              <div class="spot__foot">
+                <span class="spot__where">У старой мельницы</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Полевой Перекус">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot spot--third reveal" data-spot data-id="greben" data-name="Теплица на Гребне" data-type="поле">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/hill-cottage.webp" alt="Небольшой дом на холме" loading="lazy">
+              <figcaption class="spot__caption">04 · маленький дом на холме</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Поле</span><span class="spot__price">≈ 3 600 ₽ / ночь</span></div>
+              <h3>Теплица на Гребне</h3>
+              <p>Маленький дом на холме: утром — туман в низине, вечером — плед на крыльце и тишина без помех.</p>
+              <div class="spot__foot">
+                <span class="spot__where">Холм с ветрами · 4 минуты пешком</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Теплица на Гребне">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot spot--third reveal" data-spot data-id="kuzneca" data-name="Кузнечный Двор" data-type="город">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/timber-limburg.webp" alt="Дом с деревянным фасадом на городской улице" loading="lazy">
+              <figcaption class="spot__caption">05 · мастерская во дворе</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Город</span><span class="spot__price">≈ 3 200 ₽ / ночь</span></div>
+              <h3>Кузнечный Двор</h3>
+              <p>Дом у старой мастерской: скрипучие половицы, кофейня через арку и лавка с горячими пирожками.</p>
+              <div class="spot__foot">
+                <span class="spot__where">Окраина старого города</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Кузнечный Двор">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot spot--panorama reveal" data-spot data-id="fonar" data-name="Фонарный Двор" data-type="город">
+            <figure class="spot__media">
+              <img src="../../assets/img/karkas/courtyard-lantern.webp" alt="Фонарь над входом в старый дом" loading="lazy">
+              <figcaption class="spot__caption">06 · фонарь над входом</figcaption>
+            </figure>
+            <div class="spot__body">
+              <div class="spot__meta"><span class="spot__type">Город</span><span class="spot__price">≈ 4 100 ₽ / ночь</span></div>
+              <h3>Фонарный Двор</h3>
+              <p>Тёплый деревянный дом в тихом дворе. Утром — булочная за углом, вечером — фонарь над входом и разговоры до полуночи.</p>
+              <p class="spot__extra">Лучше всего заезжать в пятницу: в субботу во дворе бывает маленький рынок.</p>
+              <div class="spot__foot">
+                <span class="spot__where">Двор за чайной · 7 минут от вокзала</span>
+                <button class="fav" type="button" data-fav aria-pressed="false" aria-label="Добавить в избранное: Фонарный Двор">♡</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty" data-empty hidden>
+          <span class="empty__icon" aria-hidden="true">⌕</span>
+          <h3>Здесь пока тихо</h3>
+          <p>Попробуйте другое название или верните все типы мест.</p>
+          <button class="btn btn--ghost" type="button" data-reset>Сбросить фильтры</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight section--how" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Как это работает</span>
+          <h2>От настроения до чемодана — три шага</h2>
+          <p>Никаких звонков и заявок: карта, отметки и небольшая форма для плана поездки.</p>
+        </div>
+        <div class="how-grid">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Выберите настроение</h3>
+            <p>Лес, поле или город. Один клик по фильтру — и на карте остаются только подходящие места.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Отметьте ♡</h3>
+            <p>Собирайте понравившиеся дома в избранное. Счётчик в поиске всегда показывает, сколько уже отложено.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Прикиньте дату</h3>
+            <p>Укажите почту, день выезда и число гостей — форма покажет, как выглядит план поездки.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight section--plan" id="plan">
+      <div class="container plan-wrap reveal">
+        <div class="plan-copy">
+          <span class="eyebrow">Планирование поездки</span>
+          <h2>Соберите выезд за минуту</h2>
+          <p>Проверьте, кто едет и когда. Форма демонстрационная: после нажатия появится уведомление, данные никуда не отправляются.</p>
+          <ul class="plan__list">
+            <li>Дом из избранного — уже в уме</li>
+            <li>Дата и число гостей — в одной строке</li>
+            <li>Ни оплаты, ни брони, ни звонков</li>
+          </ul>
+        </div>
+        <form class="plan-form" data-demo-form data-success="Маршрут прикинут. Это демо — данные не отправлены." novalidate>
+          <div class="field">
+            <label for="plan-email">Почта для маршрута</label>
+            <input id="plan-email" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="you@example.com">
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="plan-date">Дата выезда</label>
+            <input id="plan-date" name="date" type="date" data-rule="required">
+            <span class="field__error" data-error-for="date"></span>
+          </div>
+          <div class="field">
+            <label for="plan-guests">Гостей</label>
+            <input id="plan-guests" name="guests" type="number" min="1" max="8" value="2" data-rule="required" inputmode="numeric">
+            <span class="field__error" data-error-for="guests"></span>
+          </div>
+          <button class="btn" type="submit">Прикинуть поездку</button>
+          <p class="form-note">Можно просто посмотреть, как работает форма.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>ТРОПА · демо-карта тихих мест · фото из Wikimedia Commons · <a href="../../assets/img/CREDITS.md">лицензии и авторство</a></span>
+      <a href="../../index.html">← Все демо</a>
+    </div>
+  </footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

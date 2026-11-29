@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe3">
+  <meta name="description" content="ОТТИСК — независимая ризограф-мастерская и издательство маленьких тиражей. Демо-страница с вкладками, FAQ и заявкой на тираж.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; form-action 'none'">
+  <title>ОТТИСК — печать как искусство · демо</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/base.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="ОТТИСК — наверх"><span class="logo__mark" aria-hidden="true">ОТ</span><span>ОТТИСК <span class="logo__slash">/ ризограф</span></span></a>
+      <nav class="nav" data-nav aria-label="Навигация">
+        <a href="#editions">Тиражи</a>
+        <a href="#process">Как печатаем</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#request">Заявка</a>
+        <a href="../../index.html">← Портфолио</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn btn--small" type="button" data-scroll-to="#request">Записаться</button>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="eyebrow reveal">Независимая мастерская · Москва · с 2017</span>
+          <h1 class="reveal"><span class="h1-line">ПЕЧАТЬ</span><span class="h1-line h1-line--blue">КАК</span><span class="h1-line h1-line--pink">ИСКУССТВО</span></h1>
+          <p class="lead reveal">Крутим барабан ризографа и ставим свинцовые буквы вручную. Небольшие тиражи книжек, плакатов и открыток — с бумажной пылью, неровными краями и живым цветом.</p>
+          <div class="hero__actions reveal">
+            <button class="btn" type="button" data-scroll-to="#editions">Посмотреть тиражи</button>
+            <button class="btn btn--ghost" type="button" data-scroll-to="#process">Как мы печатаем</button>
+          </div>
+          <div class="hero__facts reveal">
+            <div><b>от 30</b><span>экземпляров</span></div>
+            <div><b>2</b><span>краски в один проход</span></div>
+            <div><b>5–12</b><span>дней до коробки</span></div>
+          </div>
+        </div>
+        <figure class="cut cut--hero hero__picture reveal">
+          <span class="cut__frame"><img src="../../assets/img/proizvodstvo/hero-press.webp" width="960" height="710" alt="Старый печатный станок в мастерской ОТТИСК" fetchpriority="high"></span>
+          <figcaption>Наш старший станок. Крутится тише, чем кофеварка.</figcaption>
+          <span class="sticker sticker--pink" aria-hidden="true">не цифровая печать</span>
+          <span class="sticker sticker--blue" aria-hidden="true">оттиск № 1</span>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="editions">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Каталог мастерской</span>
+          <h2>Тиражи, которые можно подержать</h2>
+          <p>Четыре серии, которые мы печатаем постоянно. Бумагу и краски собираем под каждый выпуск — поэтому два оттиска никогда не совпадают до пикселя.</p>
+        </div>
+
+        <div class="service-tabs reveal" data-service-tabs role="tablist" aria-label="Серии тиражей">
+          <button type="button" id="otlisk-tab-riso" data-service-tab="riso" class="is-active" role="tab" aria-selected="true" aria-controls="otlisk-panel-riso" tabindex="0">Ризограф</button>
+          <button type="button" id="otlisk-tab-letterpress" data-service-tab="letterpress" role="tab" aria-selected="false" aria-controls="otlisk-panel-letterpress" tabindex="-1">Леттерпресс</button>
+          <button type="button" id="otlisk-tab-booklet" data-service-tab="booklet" role="tab" aria-selected="false" aria-controls="otlisk-panel-booklet" tabindex="-1">Книжечки</button>
+          <button type="button" id="otlisk-tab-postcard" data-service-tab="postcard" role="tab" aria-selected="false" aria-controls="otlisk-panel-postcard" tabindex="-1">Открытки</button>
+        </div>
+
+        <div class="service-panel is-active" id="otlisk-panel-riso" data-service-panel="riso" role="tabpanel" aria-labelledby="otlisk-tab-riso" aria-hidden="false">
+          <div class="service-panel__copy">
+            <span class="service__num">Серия 01</span>
+            <h3>«Двухцветный шум»</h3>
+            <p>Плакаты и вкладыши на ризографе: два барабана, бумага 120 г, лёгкое смещение краски. Для случаев, когда нужен тираж с характером, а не глянец.</p>
+            <ul class="service__list"><li>формат А3 или А4</li><li>розовая + ультрамарин</li><li>тираж 30–300</li></ul>
+            <dl class="spec"><dt>Бумага</dt><dd>Gasen, 120 г</dd><dt>Краски</dt><dd>2 из нашей коллекции</dd><dt>Срок</dt><dd>4–6 дней</dd></dl>
+          </div>
+          <div class="service-panel__side">
+            <figure class="cut cut--tab">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/typefaces.webp" width="960" height="720" alt="Листы с пробными шрифтами в мастерской" loading="lazy"></span>
+              <figcaption>Пробные листы: подбираем пару красок.</figcaption>
+            </figure>
+            <div class="service__meta"><span>ориентир от</span><strong>9 600 ₽</strong><button class="btn btn--ghost btn--small" type="button" data-scroll-to="#request">Уточнить тираж</button></div>
+          </div>
+        </div>
+
+        <div class="service-panel" id="otlisk-panel-letterpress" data-service-panel="letterpress" role="tabpanel" aria-labelledby="otlisk-tab-letterpress" aria-hidden="true" hidden>
+          <div class="service-panel__copy">
+            <span class="service__num">Серия 02</span>
+            <h3>«Твёрдый оттиск»</h3>
+            <p>Ручной набор и пресс с плотным прижимом. Буквы продавливаются в лист — рельеф видно даже с закрытыми глазами.</p>
+            <ul class="service__list"><li>открытки и визитки</li><li>один или два цвета</li><li>тираж 50–400</li></ul>
+            <dl class="spec"><dt>Бумага</dt><dd>плотная, 300 г</dd><dt>Прижим</dt><dd>вручную, лист за листом</dd><dt>Срок</dt><dd>6–8 дней</dd></dl>
+          </div>
+          <div class="service-panel__side">
+            <figure class="cut cut--tab">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/movable-type.webp" width="960" height="720" alt="Наборные литеры в деревянной кассе" loading="lazy"></span>
+              <figcaption>Свинцовые буквы ждут своей очереди в кассе.</figcaption>
+            </figure>
+            <div class="service__meta"><span>ориентир от</span><strong>14 800 ₽</strong><button class="btn btn--ghost btn--small" type="button" data-scroll-to="#request">Уточнить тираж</button></div>
+          </div>
+        </div>
+
+        <div class="service-panel" id="otlisk-panel-booklet" data-service-panel="booklet" role="tabpanel" aria-labelledby="otlisk-tab-booklet" aria-hidden="true" hidden>
+          <div class="service-panel__copy">
+            <span class="service__num">Серия 03</span>
+            <h3>«Маленькая книга»</h3>
+            <p>Тетради на 24–64 страницы, сшитые ниткой. Обложка из обёрточной бумаги, корешок без клея, внутри — белый или кремовый лист.</p>
+            <ul class="service__list"><li>105 × 148 мм</li><li>сшивка ниткой</li><li>тираж 30–200</li></ul>
+            <dl class="spec"><dt>Бумага</dt><dd>внутри 90 г, обложка 250 г</dd><dt>Переплёт</dt><dd>ручная сшивка</dd><dt>Срок</dt><dd>8–12 дней</dd></dl>
+          </div>
+          <div class="service-panel__side">
+            <figure class="cut cut--tab">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/letterpress.webp" width="960" height="640" alt="Готовые печатные листы возле пресса" loading="lazy"></span>
+              <figcaption>Готовые тетради ждут сшивки.</figcaption>
+            </figure>
+            <div class="service__meta"><span>ориентир от</span><strong>24 000 ₽</strong><button class="btn btn--ghost btn--small" type="button" data-scroll-to="#request">Уточнить тираж</button></div>
+          </div>
+        </div>
+
+        <div class="service-panel" id="otlisk-panel-postcard" data-service-panel="postcard" role="tabpanel" aria-labelledby="otlisk-tab-postcard" aria-hidden="true" hidden>
+          <div class="service-panel__copy">
+            <span class="service__num">Серия 04</span>
+            <h3>«Почтовый набор»</h3>
+            <p>Двенадцать открыток в крафтовом конверте. Рисунок идёт ризографом, подпись — леттерпрессом: одно изображение в двух состояниях.</p>
+            <ul class="service__list"><li>12 открыток в наборе</li><li>конверт из крафта</li><li>тираж 30–150 наборов</li></ul>
+            <dl class="spec"><dt>Бумага</dt><dd>кремовая, 240 г</dd><dt>Упаковка</dt><dd>крафтовый конверт</dd><dt>Срок</dt><dd>5–7 дней</dd></dl>
+          </div>
+          <div class="service-panel__side">
+            <figure class="cut cut--tab">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/metal-type.webp" width="960" height="638" alt="Металлический шрифт для мелких подписей" loading="lazy"></span>
+              <figcaption>Металлический шрифт для мелких подписей.</figcaption>
+            </figure>
+            <div class="service__meta"><span>ориентир от</span><strong>11 400 ₽</strong><button class="btn btn--ghost btn--small" type="button" data-scroll-to="#request">Уточнить тираж</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Мастерская изнутри</span>
+          <h2>Как мы печатаем</h2>
+          <p>Три движения, которые повторяем каждый день. Ничего волшебного — бумага, краска и аккуратные руки.</p>
+        </div>
+        <div class="process-grid">
+          <article class="card step reveal">
+            <span class="step__num">01 / набор</span>
+            <h3>Берём буквы</h3>
+            <p>Разбираем кассу, ставим литеры, собираем полосу вручную. Здесь решается, где появится та самая живая неровность.</p>
+            <figure class="cut cut--step">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/typefaces.webp" width="960" height="720" alt="Набор пробных шрифтов на столе мастерской" loading="lazy"></span>
+              <figcaption>Шрифты пробуем руками, а не на экране.</figcaption>
+            </figure>
+          </article>
+          <article class="card step reveal">
+            <span class="step__num">02 / печать</span>
+            <h3>Крутим барабан</h3>
+            <p>Подаём лист за листом. Ризограф смешивает краски прямо на бумаге, пресс оставляет рельеф — каждый оттиск чуть отличается от предыдущего.</p>
+            <figure class="cut cut--step">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/press-process.webp" width="960" height="960" alt="Процесс печати на ризографе в мастерской" loading="lazy"></span>
+              <figcaption>Барабан идёт: бумага делает всю работу.</figcaption>
+            </figure>
+          </article>
+          <article class="card step reveal">
+            <span class="step__num">03 / стопка</span>
+            <h3>Складываем тираж</h3>
+            <p>Считаем листы, сшиваем тетради, укладываем в коробку. Сверху кладём пробный оттиск — чтобы помнить, каким был первый лист.</p>
+            <figure class="cut cut--step">
+              <span class="cut__frame"><img src="../../assets/img/proizvodstvo/bay-view.webp" width="960" height="720" alt="Вид на рабочий зал мастерской со станками" loading="lazy"></span>
+              <figcaption>В мастерской пахнет бумагой и немного типографской краской.</figcaption>
+            </figure>
+          </article>
+        </div>
+        <p class="margin-note reveal">Заметка на полях: мы не выравниваем каждый оттиск до блеска — иначе теряется рука мастера.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Вопросы у станка</span>
+          <h2>Спрашивают за чаем</h2>
+          <p>Собрали то, о чём чаще всего говорят, пока бумага сохнет. Один ответ уже открыт — остальные можно раскрыть.</p>
+        </div>
+        <div class="faq reveal" data-accordion>
+          <details open>
+            <summary>Сколько стоит тираж?</summary>
+            <p>Книжечка на 32 страницы тиражом 100 экземпляров выходит около 24 000 ₽. Мы считаем по листам и краскам, а не по минутам разговора у станка.</p>
+          </details>
+          <details>
+            <summary>Какой минимальный тираж?</summary>
+            <p>Тридцать экземпляров на ризографе и пятьдесят на леттерпрессе. Меньше можно, но настройка съест половину дня — и цена получится нечестной.</p>
+          </details>
+          <details>
+            <summary>Можно прийти и посмотреть?</summary>
+            <p>Да. По средам и субботам мастерская открыта с одиннадцати до семнадцати. Предупредите заранее — поставим чай и покажем кассу с буквами.</p>
+          </details>
+          <details>
+            <summary>Можно ли принести свою бумагу?</summary>
+            <p>Конечно. Приносите лист формата А4 или А3 — сделаем пробный оттиск. Подходит плотность от 90 до 300 г.</p>
+          </details>
+          <details>
+            <summary>Почему цвет отличается от экрана?</summary>
+            <p>Ризографские краски смешиваются на бумаге, а не на мониторе. Поэтому мы всегда печатаем пробный лист и отдаём его вместе с тиражом.</p>
+          </details>
+          <details>
+            <summary>Как долго ждать?</summary>
+            <p>Обычно от пяти до двенадцати дней. Если бумагу привозим специально, добавляем ещё два-три дня на дорогу.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="request">
+      <div class="container order reveal">
+        <div class="order__intro">
+          <span class="eyebrow">Заявка на тираж</span>
+          <h2>Давайте напечатаем</h2>
+          <p>Напишите, что хотите держать в руках: книжечку, плакат или стопку открыток. Мы посчитаем бумагу и краски и вернёмся с парой вариантов.</p>
+          <p class="form-note">Демо: кнопка ничего не отправляет, данные остаются в этом браузере.</p>
+          <span class="sticker sticker--blue" aria-hidden="true">карандаш, не лазер</span>
+        </div>
+        <form data-demo-form data-success="Заявка записана карандашом. В демо-режиме данные не отправлены." novalidate>
+          <div class="field">
+            <label for="otlisk-name">Как к вам обращаться</label>
+            <input id="otlisk-name" name="name" type="text" data-rule="required name" autocomplete="name" placeholder="Например, Маша">
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="otlisk-email">Почта для ответа</label>
+            <input id="otlisk-email" name="email" type="email" data-rule="required email" autocomplete="email" placeholder="masha@example.com">
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="otlisk-kind">Что печатаем</label>
+            <select id="otlisk-kind" name="kind">
+              <option>Книжечка</option>
+              <option>Плакат</option>
+              <option>Открытки</option>
+              <option>Что-то своё</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="otlisk-count">Тираж, экземпляров</label>
+            <div class="range-row">
+              <input id="otlisk-count" name="count" type="range" min="30" max="500" step="10" value="100">
+              <output id="otlisk-count-value" for="otlisk-count">100</output>
+            </div>
+            <span class="range-hint">от 30 до 500</span>
+          </div>
+          <p class="price-line">Ориентир по бумаге и краскам: <output id="otlisk-price-value">≈ 8 000 ₽</output></p>
+          <div class="field">
+            <label for="otlisk-note">Пара слов о тираже</label>
+            <textarea id="otlisk-note" name="message" rows="4" data-rule="required" placeholder="Например: 32 страницы, обложка из серой бумаги, две краски"></textarea>
+            <span class="field__error" data-error-for="message"></span>
+          </div>
+          <button class="btn" type="submit">Оставить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>ОТТИСК · независимая ризограф-мастерская · фото из Wikimedia Commons — <a href="../../assets/img/CREDITS.md">лицензии и авторы</a></span>
+      <a href="../../index.html">← Портфолио</a>
+    </div>
+  </footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
