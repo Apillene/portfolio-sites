@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8e4da">
+  <meta name="description" content="Кофейня «на углу» — кофе, выпечка и тихие утра на Малой Бронной. Меню, часы работы и схема прохода от метро.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>на углу — кофейня на Малой Бронной</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../assets/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/base.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Кофейня «на углу» — наверх">
+        <span class="logo__mark" aria-hidden="true">н/у</span>
+        <span>на углу<span class="logo__dot">.</span></span>
+      </a>
+      <nav class="nav" data-nav aria-label="Навигация">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#route">Как дойти</a>
+        <a href="#contacts">Контакты</a>
+        <a href="../../index.html">← Портфолио</a>
+      </nav>
+      <div class="header__actions">
+        <button class="btn btn--small" type="button" data-scroll-to="#menu">Меню</button>
+        <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__head reveal">
+          <span class="eyebrow">Кофейня · Москва · с 2019</span>
+          <h1>на углу<span class="hero__dot">.</span></h1>
+        </div>
+        <div class="hero__body reveal">
+          <p class="lead">Кофе, который не нужно спешить допивать. Утренний эспрессо у стойки, разговоры у окна и выпечка, которую печём сами.</p>
+          <div class="hero__actions">
+            <button class="btn" type="button" data-scroll-to="#menu">Смотреть меню <span aria-hidden="true">↓</span></button>
+            <button class="btn btn--ghost" type="button" data-scroll-to="#route">Как дойти</button>
+          </div>
+        </div>
+        <div class="hero__meta reveal">
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Адрес</span>
+            <span>Малая Бронная, 18, стр. 1</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Метро</span>
+            <span>«Патриаршие пруды», выход 2</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Часы</span>
+            <span>07:30–21:00 по будням, 08:00–22:00 в выходные</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about__grid">
+        <div class="section-head reveal">
+          <span class="eyebrow">О нас</span>
+          <h2>Небольшое место,<br>где всё на своих местах</h2>
+        </div>
+        <div class="about__copy reveal">
+          <p>Мы открылись в 2019-м на углу Малой Бронной и небольшого переулка. С тех пор у нас не появилось филиалов и мобильного приложения — зато появились постоянные гости, которые знают, что к десяти утра уже налит фильтр-кофе.</p>
+          <ul class="about__facts">
+            <li><span class="about__fact-num">01</span><span><strong>Зерно.</strong> Берём у двух обжарщиков, меняем их раз в две недели и всегда показываем, что залито сегодня.</span></li>
+            <li><span class="about__fact-num">02</span><span><strong>Молоко.</strong> Фермерское, с коротким сроком. Овсяное держим отдельно и наливаем в чистый графин.</span></li>
+            <li><span class="about__fact-num">03</span><span><strong>Выпечка.</strong> Печём утром. Если к вечеру что-то осталось — отдаём вместо того, чтобы ставить на следующий день.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu">
+      <div class="container">
+        <div class="section-head section-head--wide reveal">
+          <span class="eyebrow">Меню</span>
+          <h2>С чего начать</h2>
+          <p>Напитки и выпечка, которые чаще всего оказываются в чеке. Популярное — в первом ряду.</p>
+        </div>
+
+        <div class="menu__group">
+          <h3 class="menu__group-title">Напитки <small>кофе, чай и лимонад</small></h3>
+          <div class="menu__grid" role="list" aria-label="Напитки">
+            <article class="menu-card menu-card--popular reveal" role="listitem">
+              <span class="menu-card__badge">популярное</span>
+              <h4>Капучино</h4>
+              <p>Плотная пенка, 300 мл. Тот самый, с которым начинается утро.</p>
+              <span class="menu-card__price">240 ₽</span>
+            </article>
+            <article class="menu-card menu-card--popular reveal" role="listitem">
+              <span class="menu-card__badge">популярное</span>
+              <h4>Латте</h4>
+              <p>Мягче капучино, 350 мл. Хорош с корицей и книгой.</p>
+              <span class="menu-card__price">260 ₽</span>
+            </article>
+            <article class="menu-card menu-card--popular reveal" role="listitem">
+              <span class="menu-card__badge">популярное</span>
+              <h4>Американо</h4>
+              <p>Эспрессо и горячая вода, 300 мл. Ничего лишнего.</p>
+              <span class="menu-card__price">190 ₽</span>
+            </article>
+            <article class="menu-card menu-card--popular reveal" role="listitem">
+              <span class="menu-card__badge">популярное</span>
+              <h4>Раф</h4>
+              <p>Эспрессо, сливки и ваниль, 350 мл. Скорее десерт, чем кофе.</p>
+              <span class="menu-card__price">320 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Эспрессо</h4>
+              <p>30 мл. Крепкий, с плотным телом и лёгкой горчинкой.</p>
+              <span class="menu-card__price">150 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Флэт уайт</h4>
+              <p>180 мл. Меньше молока, больше кофе. Для тех, кто знает.</p>
+              <span class="menu-card__price">270 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Фильтр-кофе</h4>
+              <p>250 мл. Сегодняшняя обжарка, мягкий и чистый вкус.</p>
+              <span class="menu-card__price">230 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Какао</h4>
+              <p>300 мл. Густое, на молоке, без лишнего сахара.</p>
+              <span class="menu-card__price">280 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Матча-латте</h4>
+              <p>350 мл. Настоящая матча и молоко — бодрит мягче кофе.</p>
+              <span class="menu-card__price">350 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Афогато</h4>
+              <p>120 мл. Эспрессо по шарику ванильного мороженого.</p>
+              <span class="menu-card__price">300 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Чай зелёный</h4>
+              <p>300 мл. Завариваем порционно, не из большого кувшина.</p>
+              <span class="menu-card__price">200 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Лимонад домашний</h4>
+              <p>350 мл. Лимон, мята и немного сахара. Летом — самое то.</p>
+              <span class="menu-card__price">250 ₽</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu__group">
+          <h3 class="menu__group-title">Выпечка <small>печём утром и печём сами</small></h3>
+          <div class="menu__grid menu__grid--bakery" role="list" aria-label="Выпечка">
+            <article class="menu-card reveal" role="listitem">
+              <h4>Круассан</h4>
+              <p>Слоёный, на сливочном масле. Хрустит даже к обеду.</p>
+              <span class="menu-card__price">180 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Булка с корицей</h4>
+              <p>Пышная, с корицей и тонкой сахарной корочкой.</p>
+              <span class="menu-card__price">210 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Пирог с яблоком</h4>
+              <p>Яблоки и корица, мягкое тесто. Хорош к фильтр-кофе.</p>
+              <span class="menu-card__price">230 ₽</span>
+            </article>
+            <article class="menu-card reveal" role="listitem">
+              <h4>Печенье с шоколадом</h4>
+              <p>Крупное, с кусочками тёмного шоколада. К эспрессо — самое то.</p>
+              <span class="menu-card__price">150 ₽</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu__extras reveal">
+          <div class="menu__extras-head">
+            <span class="menu__extras-mark" aria-hidden="true">+</span>
+            <div>
+              <h3>Добавьте к напитку</h3>
+              <p>Небольшая доплата — и тот же напиток звучит иначе. Выберите одну добавку или сразу несколько.</p>
+            </div>
+          </div>
+          <ul class="extras">
+            <li class="extra">
+              <span class="extra__name">Овсяное молоко</span>
+              <span class="extra__price">+60 ₽</span>
+            </li>
+            <li class="extra">
+              <span class="extra__name">Сироп: ваниль, лещина, карамель</span>
+              <span class="extra__price">+50 ₽</span>
+            </li>
+            <li class="extra">
+              <span class="extra__name">Двойной шот эспрессо</span>
+              <span class="extra__price">+70 ₽</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="route" class="section route">
+      <div class="container route__grid">
+        <div class="route__info reveal">
+          <span class="eyebrow">Как дойти</span>
+          <h2>Пять минут от метро</h2>
+          <p class="route__address">Москва, Малая Бронная, 18, стр. 1</p>
+          <p>Ближайшая станция — «Патриаршие пруды», выход 2. Дойти можно пешком, без перехода внутрь двора с другой стороны.</p>
+          <ol class="steps">
+            <li><span>1</span><p>Выйдите из метро на Малую Бронную и идите в сторону сквера.</p></li>
+            <li><span>2</span><p>Пройдите мимо домов 12 и 14 — примерно 350 метров по правой стороне.</p></li>
+            <li><span>3</span><p>У дома 18 сверните во двор. Мы справа, за зелёной дверью с табличкой.</p></li>
+          </ol>
+          <div class="route__actions">
+            <a class="btn" href="https://yandex.ru/maps/?rtext=55.7606,37.5875~55.7594,37.5906&amp;rtt=pd" target="_blank" rel="noopener noreferrer">Маршрут в Яндексе <span aria-hidden="true">↗</span></a>
+            <button class="btn btn--ghost" type="button" data-copy-address>Копировать адрес</button>
+          </div>
+        </div>
+
+        <figure class="map reveal">
+          <svg viewBox="0 0 720 460" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Схема прохода от метро «Патриаршие пруды» к кофейне «на углу»</title>
+            <desc id="map-desc">От станции метро идём по Малой Бронной на север, затем сворачиваем во двор к дому 18. Путь занимает около пяти минут.</desc>
+            <rect x="0" y="0" width="720" height="460" class="map-bg"/>
+            <g class="map-blocks">
+              <rect x="24" y="24" width="188" height="126"/>
+              <rect x="232" y="24" width="212" height="126"/>
+              <rect x="464" y="24" width="232" height="126"/>
+              <rect x="24" y="170" width="188" height="122"/>
+              <rect x="464" y="170" width="232" height="122"/>
+              <rect x="24" y="312" width="188" height="126"/>
+              <rect x="232" y="312" width="212" height="126"/>
+              <rect x="464" y="312" width="232" height="126"/>
+            </g>
+            <g class="map-roads">
+              <path d="M0 162h720M0 300h720"/>
+              <path d="M220 0v460M452 0v460"/>
+            </g>
+            <path class="map-route" d="M92 340 C 132 306, 154 276, 186 248 S 252 206, 300 180 C 340 158, 358 118, 394 94"/>
+            <g class="map-marker">
+              <circle cx="92" cy="340" r="20"/>
+              <text x="92" y="347" text-anchor="middle">М</text>
+            </g>
+            <g class="map-cafe">
+              <circle cx="394" cy="94" r="22"/>
+              <path d="M383 88h20c0 10-5 16-10 16s-10-6-10-16ZM403 91c7 0 9 4 9 8s-3 6-8 6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            </g>
+            <text x="92" y="386" text-anchor="middle" class="map-label">Патриаршие пруды</text>
+            <text x="92" y="404" text-anchor="middle" class="map-label map-label--muted">выход 2</text>
+            <text x="420" y="100" class="map-label">на углу · дом 18</text>
+            <text x="245" y="285" class="map-label map-label--street">Малая Бронная</text>
+            <text x="470" y="248" class="map-label map-label--street">переулок</text>
+            <g class="map-compass" transform="translate(650 70)">
+              <path d="M0 0v34M-6 8 0 0l6 8" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <text x="0" y="52" text-anchor="middle">С</text>
+            </g>
+          </svg>
+          <figcaption>Схема для понимания, где мы находимся. Для навигации откройте маршрут по кнопке выше.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">на углу<span class="logo__dot">.</span></span>
+          <p>Кофе и выпечка каждый день. Приходите пораньше — к десяти фильтр уже налит.</p>
+        </div>
+        <div class="footer__col">
+          <h3>Адрес и часы</h3>
+          <address>Москва,<br>Малая Бронная, 18, стр. 1</address>
+          <p>Пн–пт 07:30–21:00<br>Сб–вс 08:00–22:00</p>
+        </div>
+        <div class="footer__col">
+          <h3>Связаться</h3>
+          <p><a href="tel:+74950001234">+7 (495) 000-12-34</a><br><a href="mailto:hello@na-uglu.example">hello@na-uglu.example</a></p>
+          <p class="footer__hint">Телефон и почта приведены для примера.</p>
+        </div>
+        <div class="footer__col">
+          <h3>Документы</h3>
+          <ul class="footer__links">
+            <li><a href="#" data-demo-link>Условия оферты</a></li>
+            <li><a href="#" data-demo-link>Политика обработки данных</a></li>
+            <li><a href="#" data-demo-link>Правила посещения</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 «на углу». Демонстрационный сайт: адрес, цены и контакты приведены для примера.</span>
+        <span>HTML · CSS · JS без библиотек</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
